@@ -1,0 +1,87 @@
+\documentclass{aastex701}
+
+\shorttitle{A hidden M-dwarf pair in a Gaia DR4 neutron-star candidate}
+\shortauthors{Hawi}
+
+\begin{document}
+
+\title{A Compact Hierarchical Triple Masquerading as a Neutron-star Candidate in Gaia DR4}
+
+\author{Karim Hawi}
+\affiliation{Independent researcher, Lexington, SC, USA}
+\email{karimhawi@hotmail.com}
+
+\begin{abstract}
+Gaia DR4 shows TYC 6904-517-1 ($G = 11.2$) to be an F star with a 1.2\,$M_\odot$ companion that adds almost no light, which would make the companion a neutron-star candidate. I show that the companion is a pair of M dwarfs. The DR4 epoch velocities give an outer orbit with $P = 192.40$\,d and $e = 0.701$, and the epoch astrometry gives $i = 80.5^\circ$. TESS shows grazing eclipses, 2.6--2.7\,ppt deep, of a 0.9066\,d inner binary diluted by the F star. The 133 eclipse times follow an N-body prediction made from the Gaia orbit with no free parameter beyond a linear ephemeris ($\chi^2 = 153.7$, against 267.5 for the ephemeris alone), including the period jump at the 2023 outer periastron. The inner pair has $1.18 \pm 0.06\,M_\odot$.
+\end{abstract}
+
+\keywords{\uat{Multiple stars}{1081} --- \uat{Eclipsing binary stars}{444} --- \uat{Eclipsing binary minima timing method}{443} --- \uat{Astrometric binary stars}{79} --- \uat{Neutron stars}{1108}}
+
+\section{Introduction}
+
+Single-lined Gaia DR4 \citep{gaia2016, gaiadr4} orbits with dark 1.2--1.5\,$M_\odot$ companions to F stars are natural neutron-star candidates. A known impostor is a close pair of M dwarfs: as massive as a neutron star, but far fainter than an F primary, so photocentre and spectral-energy-distribution tests cannot see it. I report one such impostor, TYC 6904-517-1 (Gaia DR4 6750320663707295104, TIC 209218292), and confirm it as a compact hierarchical triple through its eclipse timing.
+
+\section{The outer orbit}
+
+A Keplerian fit to the 43 DR4 per-transit RVS velocities (2014--2019; \citealt{blomme2026}) gives $P_\mathrm{out} = 192.40 \pm 0.20$\,d, $e_\mathrm{out} = 0.701 \pm 0.025$, $K = 32.7^{+1.7}_{-1.4}$\,km\,s$^{-1}$, $\omega = 106 \pm 3^\circ$ and $f(M) = 0.254 \pm 0.017\,M_\odot$ ($\chi^2 = 20$ for 37 degrees of freedom). The DR4 \texttt{RvsTwoBodyOrbit} solution \citep{damerdji2026} ($e = 0.41$, $K = 22.8$\,km\,s$^{-1}$) fits the same velocities much worse ($\chi^2 = 256$). The DR4 epoch astrometry \citep{hernandez2026} gives $i_\mathrm{out} = 80.5 \pm 0.7^\circ$. For an F primary of 1.3\,$M_\odot$ ($T_\mathrm{eff} \approx 6400$\,K, $R \approx 2.0\,R_\odot$), the companion has 1.2\,$M_\odot$ and contributes almost no $G$-band light: at face value, a neutron star.
+
+\section{TESS eclipses on the target}
+
+TESS \citep{ricker2015} observed the star in Sectors 67 (2023, including 120-s data), 92 and 94 (2025). SPOC \citep{jenkins2016} flagged a threshold-crossing event at half the true period without identifying its nature. My aperture photometry from the full-frame images shows two nearly equal, grazing eclipses per 0.9066\,d cycle, 2.6 and 2.7\,ppt deep and about 1.5\,h long. Difference images place the eclipse source 1--3$''$ from the target in every sector. Every Gaia neighbour within 150$''$ is excluded ($\Delta\chi^2 = 56$--430, or eclipses deeper than 100\%).
+
+A model of two limb-darkened spheres diluted by the F star, with the pair supplying $2.3 \pm 0.5$\% of the TESS-band light as the SED implies, gives $i_\mathrm{in} = 79.9 \pm 1.2^\circ$, $(R_1 + R_2)/a = 0.281 \pm 0.012$ and a surface-brightness ratio of $1.06 \pm 0.05$: the stars are near twins. With the dynamical pair mass (below), $R_1 + R_2 = 1.16 \pm 0.05\,R_\odot$, as expected for two $\approx 0.59\,M_\odot$ dwarfs. The inner inclination matches the outer one.
+
+\section{Eclipse timing confirms the triple}
+
+I measured 133 eclipse times, each to about 3.5\,min, and compared them with predictions drawn from the RV-orbit posterior, with masses tied to $f(M)$ and $i_\mathrm{out}$ (Figure~\ref{fig:oc}). The predictions come from N-body integrations with REBOUND and IAS15 \citep{rein2012, rein2015} of a coplanar triple with a circular inner orbit and equal inner masses, plus the light-travel time. Each model has a free linear ephemeris and nothing else. For the 133 eclipses (131 degrees of freedom), $\chi^2$ is 267.5 for the linear ephemeris, 194 (5--95\% over posterior draws: 181--211) for the light-travel time alone, 194 (182--207) for the dynamics alone, and 153.7 (151--163) for the full N-body model.
+
+The light-time semi-amplitude is about 3.7\,min. The eccentric tertiary also changes the inner period at each periastron passage, by $\Delta P/P \approx 3 \times 10^{-4}$, producing a jump of about 8\,min in the eclipse times. Sector 67 caught such a passage: its local period exceeds the 2023--2025 mean by $(2.9 \pm 0.5) \times 10^{-4}$, against a predicted $2.6 \times 10^{-4}$. With its amplitude left free, the N-body curve is preferred at $1.17 \pm 0.08$ times its predicted size; a light-time-only curve would need twice the amplitude the velocities allow. The result holds for an independent light-curve reduction (QLP; \citealt{huang2020}) and for primary-only and secondary-only eclipse times. Mutual inclinations of 40$^\circ$ and 70$^\circ$ fit worse ($\Delta\chi^2 = 11$, 37). Combining the timing with the RV and astrometric constraints gives a pair mass of $1.18 \pm 0.06\,M_\odot$ and $M_\mathrm{F}/M_\mathrm{pair} = 1.12 \pm 0.05$.
+
+\begin{figure}[ht!]
+\plotone{fig1_oc.pdf}
+\caption{Eclipse-time residuals (O$-$C) of the inner pair against a linear ephemeris. Black points: TESS eclipse times as 2-d means (grey: single eclipses). Red: N-body prediction (light time plus dynamics); blue dashed: light time only; green dotted: dynamical part only; all for the RV-posterior draw with the lowest $\chi^2$, with only a linear ephemeris fitted. Grey vertical lines mark outer periastron passages. Lower panels: each sector, with residuals from the N-body curve. \label{fig:oc}}
+\end{figure}
+
+\section{Stability and context}
+
+The triple has $a_\mathrm{out}/a_\mathrm{in} \approx 46$ and an outer periastron distance of $13.7\,a_\mathrm{in}$, against the \citet{mardling2001} stability limit of $6.0\,a_\mathrm{in}$. Its period ratio, $P_\mathrm{out}/P_\mathrm{in} = 212$, is unremarkable; its outer eccentricity is not. Among 80 triples with $P_\mathrm{out} < 1$\,yr and a known $e_\mathrm{out}$ in the Multiple Star Catalog \citep{tokovinin2018}, the median $e_\mathrm{out}$ is 0.26 and only one has $e_\mathrm{out} \geq 0.68$. None of the 35 Kepler eclipse-timing triples with $P_\mathrm{out} < 1$\,yr \citep{borkovits2016} exceeds 0.66. The inner pair resembles the 0.906\,d red-dwarf pair of HD 181068 \citep{derekas2011}, which has a circular 45\,d outer orbit.
+
+\section{Implications}
+
+Gaia DR4 searches for dark companions to F and early-G stars should treat a $\approx 1.2\,M_\odot$ ``dark'' companion as a possible pair of M dwarfs until high-cadence photometry rules this out. The next outer periastron passages fall on 2027 March 19 and 2027 September 27 ($\pm 1$\,d); eclipse timing across either would map the predicted jump directly, and near-infrared spectroscopy would give the masses of the two M dwarfs. The eclipse times, velocities and scripts are available on Zenodo at \dataset[doi:10.5281/zenodo.25208722]{https://doi.org/10.5281/zenodo.25208722}.
+
+\begin{acknowledgments}
+This work has made use of data from the European Space Agency (ESA) mission Gaia (\url{https://www.cosmos.esa.int/gaia}), processed by the Gaia Data Processing and Analysis Consortium (DPAC, \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the Gaia Multilateral Agreement. This paper includes data collected with the TESS mission, obtained from the MAST data archive at the Space Telescope Science Institute (STScI). Funding for US Institutions for the TESS mission is provided by the NASA Explorer Program. STScI is operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS5--26555.
+\end{acknowledgments}
+
+\facilities{Gaia, TESS}
+
+\software{astropy \citep{astropy2013, astropy2018, astropy2022}, astroquery \citep{ginsburg2019}, emcee \citep{foremanmackey2013}, lightkurve \citep{lightkurve2018}, REBOUND \citep{rein2012}}
+
+\section*{Disclosure statement}
+AI tools were used to write the analysis code and to draft the manuscript text and figure of this note, under the author's direction. The tool used was Claude Opus 5.5 (Anthropic). The author has checked the text, figure and references, and responsibility for the final manuscript lies entirely with the author.
+
+\begin{thebibliography}{}
+\bibitem[Astropy Collaboration et al.(2013)]{astropy2013} Astropy Collaboration, Robitaille, T. P., Tollerud, E. J., et al. 2013, A\&A, 558, A33, doi:10.1051/0004-6361/201322068
+\bibitem[Astropy Collaboration et al.(2018)]{astropy2018} Astropy Collaboration, Price-Whelan, A. M., Sip{\H o}cz, B. M., et al. 2018, AJ, 156, 123, doi:10.3847/1538-3881/aabc4f
+\bibitem[Astropy Collaboration et al.(2022)]{astropy2022} Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et al. 2022, ApJ, 935, 167, doi:10.3847/1538-4357/ac7c74
+\bibitem[Blomme et al.(2026)]{blomme2026} Blomme, R., Fr{\'e}mat, Y., Marchal, O., et al. 2026, A\&A, in press, doi:10.1051/0004-6361/202662554
+\bibitem[Borkovits et al.(2016)]{borkovits2016} Borkovits, T., Hajdu, T., Sztakovics, J., et al. 2016, MNRAS, 455, 4136, doi:10.1093/mnras/stv2530
+\bibitem[Damerdji et al.(2026)]{damerdji2026} Damerdji, Y., Gosset, E., Delchambre, L., et al. 2026, arXiv:2612.07386
+\bibitem[Derekas et al.(2011)]{derekas2011} Derekas, A., Kiss, L. L., Borkovits, T., et al. 2011, Sci, 332, 216, doi:10.1126/science.1201762
+\bibitem[Foreman-Mackey et al.(2013)]{foremanmackey2013} Foreman-Mackey, D., Hogg, D. W., Lang, D., \& Goodman, J. 2013, PASP, 125, 306, doi:10.1086/670067
+\bibitem[Gaia Collaboration et al.(2016)]{gaia2016} Gaia Collaboration, Prusti, T., de Bruijne, J. H. J., et al. 2016, A\&A, 595, A1, doi:10.1051/0004-6361/201629272
+\bibitem[Gaia Collaboration et al.(2026)]{gaiadr4} Gaia Collaboration, Brown, A. G. A., Vallenari, A., et al. 2026, A\&A, in press, doi:10.1051/0004-6361/202663679
+\bibitem[Ginsburg et al.(2019)]{ginsburg2019} Ginsburg, A., Sip{\H o}cz, B. M., Brasseur, C. E., et al. 2019, AJ, 157, 98, doi:10.3847/1538-3881/aafc33
+\bibitem[Hern{\'a}ndez et al.(2026)]{hernandez2026} Hern{\'a}ndez, J., Lindegren, L., Klioner, S., et al. 2026, A\&A, in press, doi:10.1051/0004-6361/202662345
+\bibitem[Huang et al.(2020)]{huang2020} Huang, C. X., Vanderburg, A., P{\'a}l, A., et al. 2020, RNAAS, 4, 204, doi:10.3847/2515-5172/abca2e
+\bibitem[Jenkins et al.(2016)]{jenkins2016} Jenkins, J. M., Twicken, J. D., McCauliff, S., et al. 2016, Proc. SPIE, 9913, 99133E, doi:10.1117/12.2233418
+\bibitem[Lightkurve Collaboration et al.(2018)]{lightkurve2018} Lightkurve Collaboration, Cardoso, J. V. d. M., Hedges, C., et al. 2018, Astrophysics Source Code Library, ascl:1812.013
+\bibitem[Mardling \& Aarseth(2001)]{mardling2001} Mardling, R. A., \& Aarseth, S. J. 2001, MNRAS, 321, 398, doi:10.1046/j.1365-8711.2001.03974.x
+\bibitem[Rein \& Liu(2012)]{rein2012} Rein, H., \& Liu, S.-F. 2012, A\&A, 537, A128, doi:10.1051/0004-6361/201118085
+\bibitem[Rein \& Spiegel(2015)]{rein2015} Rein, H., \& Spiegel, D. S. 2015, MNRAS, 446, 1424, doi:10.1093/mnras/stu2164
+\bibitem[Ricker et al.(2015)]{ricker2015} Ricker, G. R., Winn, J. N., Vanderspek, R., et al. 2015, JATIS, 1, 014003, doi:10.1117/1.JATIS.1.1.014003
+\bibitem[Tokovinin(2018)]{tokovinin2018} Tokovinin, A. 2018, ApJS, 235, 6, doi:10.3847/1538-4365/aaa1a5
+\end{thebibliography}
+
+\end{document}

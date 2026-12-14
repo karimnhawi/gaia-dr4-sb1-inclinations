@@ -1,0 +1,13 @@
+# catalogue pipeline (bhsearch/, scripts/)
+numpy
+scipy
+pandas
+pyarrow
+astropy
+fsspec
+matplotlib
+# triple analysis (triple/scripts/)
+lightkurve
+astroquery
+emcee
+rebound

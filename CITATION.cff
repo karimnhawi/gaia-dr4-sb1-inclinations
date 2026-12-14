@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this catalogue or code, please cite the Zenodo record."
+title: "Astrometric inclinations for 367,260 Gaia DR4 single-lined spectroscopic binaries, with supporting data for two research notes"
+version: v1
+date-released: 2026-12-14
+doi: 10.5281/zenodo.25208722
+license: CC-BY-4.0
+repository-code: "https://github.com/karimnhawi/gaia-dr4-sb1-inclinations"
+type: dataset
+authors:
+  - family-names: Hawi
+    given-names: Karim
+    affiliation: Independent researcher
+keywords:
+  - Gaia DR4
+  - astrometric binaries
+  - spectroscopic binaries
+  - neutron stars
+  - white dwarfs
+  - hierarchical triples
+  - eclipse timing
