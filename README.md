@@ -34,16 +34,15 @@ Others reported A and B independently in December 2026: A by V. Mathur ([Zenodo]
 
 **4. 68 new binary orbits.** A blind search of the epoch astrometry finds 68 binaries that have no orbit in any DR4 table. In each case the DR4 per-transit radial velocities confirm the orbit.
 
-**5. In progress: the companion of the gamma-ray binary HESS J0632+057.** With the period fixed at the 317.3-day X-ray period, the Be star HD 259440 shows a wobble of about 0.1 mas in the DR4 epoch astrometry. For a Be star of 13.2–19 M☉ this gives a companion of 1.5 (+0.6/−0.5) M☉ in a nearly edge-on orbit, and 1.3 (+0.3/−0.2) M☉ when published SALT velocities are added. The detection is moderate: one of 170 ordinary stars near the target and two of 42 comparable Be stars elsewhere show as large a signal at that period. Orbits injected into those Be stars' data give a wobble as small as the observed one in 0.2% of cases for a 3 M☉ companion. This is a draft and has not been submitted.
+**5. The companion of the gamma-ray binary HESS J0632+057.** With the period fixed at the 317.3-day X-ray period, the Be star HD 259440 shows a wobble of about 0.1 mas in the DR4 epoch astrometry. For a Be star of 13.2–19 M☉ this gives a companion of 1.5 (+0.6/−0.5) M☉ in a nearly edge-on orbit, and 1.3 (+0.3/−0.2) M☉ when published SALT velocities are added. The detection is moderate: one of 170 ordinary stars near the target and two of 42 comparable Be stars elsewhere show as large a signal at that period. Orbits injected into those Be stars' data give a wobble as small as the observed one in 0.2% of cases for a 3 M☉ companion.
 
 ## Research notes
 
-Both notes were submitted to *Research Notes of the AAS* on 14 December 2026. The LaTeX sources and PDFs in [`paper/`](paper/) are the submitted versions.
+Three notes have been submitted to *Research Notes of the AAS*: the first two on 14 December 2026 and the third on 15 December 2026. The LaTeX sources and PDFs in [`paper/`](paper/) are the submitted versions.
 
 1. *Astrometric Inclinations for 367,000 Gaia DR4 Single-lined Binaries, and Three K Dwarfs with 1.3–1.4 M☉ Dark Companions in 3–9 Day Orbits*: [PDF](paper/catalogue/catalogue.pdf)
 2. *A Compact Hierarchical Triple Masquerading as a Neutron-star Candidate in Gaia DR4*: [PDF](paper/triple/triple.pdf)
-
-A third note is a draft that has not been submitted: *Gaia DR4 Astrometry Favours a Neutron-star-mass Companion in the Gamma-ray Binary HESS J0632+057*: [PDF](paper/grb/j0632.pdf)
+3. *Gaia DR4 Astrometry Favours a Neutron-star-mass Companion in the Gamma-ray Binary HESS J0632+057*: [PDF](paper/grb/j0632.pdf)
 
 ## Data
 
@@ -57,7 +56,7 @@ The catalogue (CSV and Parquet), the column definitions, the validation report, 
 | `scripts/` | Catalogue pipeline: extraction, fixed-period fits, catalogue build, validation, candidate vetting, figures |
 | `triple/scripts/` | TYC 6904-517-1: TESS light curves, eclipse timing, RV MCMC, N-body timing model (REBOUND), eclipse model, figure |
 | `grb/` | HESS J0632+057: epoch download, fixed-period fits at the published orbits, vetting on comparison stars and Be stars, joint fit with velocities (dynesty), figure |
-| `paper/` | The two research notes (LaTeX and PDF) and the draft of the third (`paper/grb/`) |
+| `paper/` | The three research notes (LaTeX and PDF) |
 | `figures/` | The figures shown above |
 
 The code in `bhsearch/` and `scripts/` is the same as `code_snapshot.tar.gz` in the Zenodo record, and `triple/scripts/` is the same as the scripts in its `supplements.zip`.
