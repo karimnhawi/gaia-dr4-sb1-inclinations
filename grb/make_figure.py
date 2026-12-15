@@ -43,7 +43,7 @@ a.set_xlabel('trial period [d]'); a.set_ylabel(r'$\Delta\chi^2$ of a circular or
 a.set_title('(a) Gaia DR4 epoch astrometry', fontsize=10); a.legend(fontsize=7.5, loc='upper left', framealpha=1)
 
 b = ax[1]
-runs = [('gaia', 'Gaia alone', 'k', '-'), ('cc', 'Gaia + SALT absorption lines', 'C0', '--'), ('voigt', 'Gaia + SALT Balmer wings', 'C1', ':')]
+runs = [('gaia', 'Gaia alone', 'k', '-'), ('cc', 'Gaia + SALT cross-correlation', 'C0', '--'), ('voigt', 'Gaia + SALT Balmer wings', 'C1', ':')]
 bins = np.linspace(0, 5, 76)
 for key, lab, col, ls in runs:
     try:

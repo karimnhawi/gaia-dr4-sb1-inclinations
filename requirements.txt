@@ -11,3 +11,7 @@ lightkurve
 astroquery
 emcee
 rebound
+# HESS J0632+057 analysis (grb/)
+dynesty
+aiohttp
+requests
