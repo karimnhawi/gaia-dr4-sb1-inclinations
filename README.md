@@ -43,7 +43,7 @@ Both notes were submitted to *Research Notes of the AAS* on 14 December 2026. Th
 1. *Astrometric Inclinations for 367,000 Gaia DR4 Single-lined Binaries, and Three K Dwarfs with 1.3–1.4 M☉ Dark Companions in 3–9 Day Orbits*: [PDF](paper/catalogue/catalogue.pdf)
 2. *A Compact Hierarchical Triple Masquerading as a Neutron-star Candidate in Gaia DR4*: [PDF](paper/triple/triple.pdf)
 
-A third note is a draft that has not been submitted or compiled: *Gaia DR4 Astrometry Favors a Neutron-star-mass Companion in the Gamma-ray Binary HESS J0632+057* ([LaTeX](paper/grb/j0632.tex), [figure](paper/grb/fig1.pdf)).
+A third note is a draft that has not been submitted: *Gaia DR4 Astrometry Favours a Neutron-star-mass Companion in the Gamma-ray Binary HESS J0632+057*: [PDF](paper/grb/j0632.pdf)
 
 ## Data
 
