@@ -1,0 +1,90 @@
+\documentclass{aastex701}
+
+\shorttitle{Gaia DR4 astrometry of HESS J0632+057}
+\shortauthors{Hawi}
+
+% DRAFT. Compiles with Tectonic 0.17.0 and aastex701.cls from CTAN (tectonic -Z search-path=<aastex folder> j0632.tex).
+% Before submission:
+%  - the Data section points at the GitHub repository, which holds the grb/ folder only once the
+%    hess-j0632-astrometry branch is pushed; replace it with a Zenodo DOI if a new version is minted.
+\begin{document}
+
+\title{Gaia DR4 Astrometry Favours a Neutron-star-mass Companion in the Gamma-ray Binary HESS J0632+057}
+
+\author{Karim Hawi}
+\affiliation{Independent researcher, Lexington, SC, USA}
+\email{karimhawi@hotmail.com}
+
+\begin{abstract}
+The compact object in the gamma-ray binary HESS J0632+057 has no measured mass: no pulsations are seen and the published velocity orbits of its Be star disagree. I report a wobble of the Be star HD 259440 in the Gaia DR4 epoch astrometry at the 317.3\,d X-ray period. With the period fixed, a circular orbit lowers $\chi^2$ from 185.5 to 135.2. As large a signal at that period appears in one of 170 single stars near the target and in two of 42 Be stars elsewhere. Gaia alone gives a photocentre semi-major axis of $96^{+33}_{-26}$\,$\mu$as, an inclination of $98^\circ \pm 9^\circ$ and, for a Be star of 13.2--19\,$M_\odot$, a companion of $1.5^{+0.6}_{-0.5}\,M_\odot$; adding published SALT velocities gives $1.3^{+0.3}_{-0.2}\,M_\odot$. Orbits injected into the Be stars' data give an amplitude as small as observed in 0.2\% of cases for a 3\,$M_\odot$ companion. The companion has the mass of a neutron star.
+\end{abstract}
+
+\keywords{\uat{Gamma-ray sources}{633} --- \uat{High mass x-ray binary stars}{733} --- \uat{Be stars}{142} --- \uat{Astrometric binary stars}{79} --- \uat{Neutron stars}{1108}}
+
+\section{Introduction}
+
+HESS J0632+057 \citep{aharonian2007, hinton2009} is one of about ten known gamma-ray binaries. Its optical star is the B0Vpe star HD 259440 (MWC 148), and its X-ray and TeV emission repeat every $317.3 \pm 0.7$\,d \citep{bongiorno2011, adams2021}. Whether the companion is a neutron star or a black hole is not known. The velocity orbit of \citet{casares2012} ($e = 0.83$, $K_1 = 22$\,km\,s$^{-1}$) allows 1.3--7.1\,$M_\odot$; that of \citet{moritani2018} ($e = 0.64$, $K_1 = 5$\,km\,s$^{-1}$) implies less than 2.5\,$M_\odot$ unless the orbit is nearly face-on; and the two place periastron a third of a cycle apart. New SALT velocities favour the second \citep{matchett2024}. No inclination has been measured.
+
+\citet{yamaguchi2018} predicted that Gaia \citep{gaia2016} could settle the question by measuring the reflex orbit of the Be star, and \citet{li2026} have just done so for PSR B1259$-$63 with Gaia DR4 \citep{gaiadr4}.
+
+\section{Detection}
+
+HD 259440 (Gaia DR4 3131822364779745536, $G = 8.90$) has 85 usable transits between 2015.2 and 2019.8 in the DR4 epoch astrometry \citep{hernandez2026}, with a median formal error of 40\,$\mu$as, and no DR4 binary solution. A single-star model gives $\chi^2 = 185.5$ for 80 degrees of freedom. With the period fixed at 317.3\,d the photocentre orbit is linear in its Thiele--Innes constants, and a circular orbit lowers $\chi^2$ to 135.2 with four more parameters. After the errors are scaled to give a reduced $\chi^2$ of one, the gain is $\Delta\chi^2 = 28.2$. A blind periodogram (Figure~\ref{fig:fig}a) has two peaks of equal height, at 311\,d and at 113\,d. They are partly aliases of each other: in simulations of the fitted 317.3\,d orbit with the star's own noise, the short-period peak is as high as the long-period one in 9\% of cases, whereas a true 113\,d signal would leave the 317\,d peak as high as observed in only 1\%. The X-ray period selects the first.
+
+I ran the same fit on 276 stars with $8 < G < 10$ and at least 60 transits that lie within 3.3$^\circ$ of the target and so share its scanning pattern. Of the 170 with $\mathrm{RUWE} < 1.2$ and no DR4 binary solution, one reaches $\Delta\chi^2 \geq 28.2$ at 317.3\,d: the M6 giant CT Mon. An orbit of 100\,$\mu$as injected into the 170 stars is recovered at $102^{+18}_{-11}$\,$\mu$as. The signal keeps its orientation in the odd and the even transits fitted separately, and its amplitude changes by less than 10\% when any one transit is removed.
+
+A Be-star disc can move the photocentre, so I ran the same fit on Be stars from SIMBAD \citep{wenger2000} (type \texttt{Be*}, $8 < G < 10$, at least 60 transits) in 31 other fields, and on the other bright stars of those fields. Of the 42 Be stars with $\mathrm{RUWE} < 1.2$ and no DR4 binary solution, as for HD 259440 ($\mathrm{RUWE} = 1.07$), two reach $\Delta\chi^2 \geq 28.2$ at 317.3\,d (HD 39478 and BD+56 566); none of 223 other stars selected in the same way does. The Be stars are noisier, with a median fitted amplitude at 317.3\,d of 25\,$\mu$as against 18\,$\mu$as. For a Be star the false-alarm rate is therefore near 5\%.
+
+\section{Orbit and companion mass}
+
+I fitted the Gaia epochs together with the SALT velocities of \citet{matchett2024} (24 nights, measured both by cross-correlation of three blue spectral regions and from Voigt fits to the Balmer emission-line wings), assuming a dark companion, so that the photocentre follows the Be star. The model has a Gaussian prior on the period ($317.3 \pm 0.7$\,d), uniform priors on $e$ (0--0.95), the time of periastron, $\omega$, $\Omega$, $\cos i$, the star's semi-major axis $a_1$ and the parallax, and a free noise term added in quadrature for each data set. The parallax is corrected by the DR4 \texttt{tentative\_parallax\_bias} of this source ($-0.061$\,mas), and the Be star mass is drawn uniformly from 13.2--19\,$M_\odot$ \citep{aragona2010}.
+
+Gaia alone gives a photocentre semi-major axis $a_0 = 96^{+33}_{-26}$\,$\mu$as, $i = 98^\circ \pm 9^\circ$ and a companion mass $M_2 = 1.5^{+0.6}_{-0.5}\,M_\odot$ (medians and 68\% intervals), with 3\% of the posterior above 3\,$M_\odot$ and 0.1\% above 5\,$M_\odot$. The orbit is preferred to a single star by a Bayes factor of about 25 ($\Delta \ln Z = 3.2$). Gaia does not constrain $e$ or the phase of periastron. Adding the SALT cross-correlation velocities gives $a_0 = 84^{+16}_{-13}$\,$\mu$as, $i = 98^\circ \pm 8^\circ$, $e = 0.28^{+0.20}_{-0.16}$, $K_1 = 6.3^{+1.8}_{-1.1}$\,km\,s$^{-1}$, periastron at X-ray phase $0.54 \pm 0.10$ and $M_2 = 1.3^{+0.3}_{-0.2}\,M_\odot$; with the Balmer emission-wing velocities instead, $M_2 = 1.2 \pm 0.1\,M_\odot$ (Figure~\ref{fig:fig}b). The velocities alone give $a_1 \sin i = 0.27^{+0.17}_{-0.10}$\,au (cross-correlation) and $0.16^{+0.03}_{-0.01}$\,au (Balmer wings), against $0.20^{+0.07}_{-0.06}$\,au from Gaia alone. The corrected parallax is $0.470 \pm 0.017$\,mas (2.13\,kpc); without the correction (2.44\,kpc) the masses rise by about 10\%.
+
+A direct test gives the same upper limit. I injected 317.3\,d orbits of random orientation and $e < 0.8$ into the epochs of the 42 Be stars, at the amplitude each companion mass would give at the distance of HD 259440, and fitted them like the target. The fitted amplitude is as small as the observed 92\,$\mu$as in 11\% of cases for 2\,$M_\odot$, 1.9\% for 2.5\,$M_\odot$ and 0.2\% for 3\,$M_\odot$ (1.7\% without the parallax correction). It is within 20\,$\mu$as of the observed value in 67\% of cases for 1.4\,$M_\odot$, and in 2\% for 3\,$M_\odot$ and for no orbit.
+
+The astrometry also separates the published orbits: at the four solutions in Table 2 of \citet{matchett2024}, $\chi^2$ is 135.6--136.8 for the three with periastron at X-ray phase 0.4--0.6, and 152.7 for the \citet{casares2012} phase of 0.99.
+
+\section{Caveats}
+
+Four limits apply. (1) The detection is moderate: the false-alarm rate is near 1 in 170 for ordinary stars and 2 in 42 for Be stars. (2) The 113\,d periodogram peak is stronger than a pure alias. If a 113\,d term is fitted alongside the circular orbit, $\chi^2$ falls to 120.1 and the 317.3\,d amplitude falls from 92 to 58\,$\mu$as, which would lower $M_2$ to about $0.9\,M_\odot$. (3) The period is close to a year, so the orbit and the parallax are correlated (coefficient $-0.5$). (4) The Be-star controls measure the noise that discs add on average, not a shift locked to the orbit of this star. The disc of HD 259440 would subtend roughly 0.1\,mas, so a shift of a few tens of $\mu$as at the orbital period cannot be excluded. Gaia DR5 will test all four.
+
+\section{Data}
+
+The code behind every number in this note is in the \texttt{grb} folder of \url{https://github.com/karimnhawi/gaia-dr4-sb1-inclinations}.
+
+\begin{figure}[ht!]
+\plotone{fig1.pdf}
+\caption{(a) Gain in $\chi^2$ of a circular orbit over a single star, against trial period, for HESS J0632+057 (black) and for 170 apparently single stars of similar brightness within 3.3$^\circ$ (grey band: median to 99th percentile; grey line: maximum). Periods near one year, where an orbit cannot be told from parallax, are masked. (b) Posterior of the companion mass from Gaia alone and from Gaia with each of the two SALT velocity series. \label{fig:fig}}
+\end{figure}
+
+\begin{acknowledgments}
+This work has made use of data from the European Space Agency (ESA) mission Gaia (\url{https://www.cosmos.esa.int/gaia}), processed by the Gaia Data Processing and Analysis Consortium (DPAC, \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the Gaia Multilateral Agreement. This research has made use of the SIMBAD database, operated at CDS, Strasbourg, France.
+\end{acknowledgments}
+
+\facilities{Gaia}
+
+\software{NumPy, SciPy, pandas, PyArrow, Matplotlib, dynesty \citep{speagle2020}}
+
+\section*{Disclosure statement}
+AI tools were used to write the analysis code and to draft the manuscript text and figure of this note, under the author's direction. The tool used was Claude Fable 5.2 (Anthropic). The author has checked the text, figure and references, and responsibility for the final manuscript lies entirely with the author.
+
+\begin{thebibliography}{}
+\bibitem[Adams et al.(2021)]{adams2021} Adams, C. B., Benbow, W., Brill, A., et al. 2021, ApJ, 923, 241, doi:10.3847/1538-4357/ac29b7
+\bibitem[Aharonian et al.(2007)]{aharonian2007} Aharonian, F., Akhperjanian, A. G., Bazer-Bachi, A. R., et al. 2007, A\&A, 469, L1, doi:10.1051/0004-6361:20077299
+\bibitem[Aragona et al.(2010)]{aragona2010} Aragona, C., McSwain, M. V., \& De Becker, M. 2010, ApJ, 724, 306, doi:10.1088/0004-637X/724/1/306
+\bibitem[Bongiorno et al.(2011)]{bongiorno2011} Bongiorno, S. D., Falcone, A. D., Stroh, M., et al. 2011, ApJL, 737, L11, doi:10.1088/2041-8205/737/1/L11
+\bibitem[Casares et al.(2012)]{casares2012} Casares, J., Rib{\'o}, M., Ribas, I., et al. 2012, MNRAS, 421, 1103, doi:10.1111/j.1365-2966.2011.20368.x
+\bibitem[Gaia Collaboration et al.(2016)]{gaia2016} Gaia Collaboration, Prusti, T., de Bruijne, J. H. J., et al. 2016, A\&A, 595, A1, doi:10.1051/0004-6361/201629272
+\bibitem[Gaia Collaboration et al.(2026)]{gaiadr4} Gaia Collaboration, Brown, A. G. A., Vallenari, A., et al. 2026, A\&A, in press, doi:10.1051/0004-6361/202663679
+\bibitem[Hern{\'a}ndez et al.(2026)]{hernandez2026} Hern{\'a}ndez, J., Lindegren, L., Klioner, S., et al. 2026, A\&A, in press, doi:10.1051/0004-6361/202662345
+\bibitem[Hinton et al.(2009)]{hinton2009} Hinton, J. A., Skilton, J. L., Funk, S., et al. 2009, ApJL, 690, L101, doi:10.1088/0004-637X/690/2/L101
+\bibitem[Li et al.(2026)]{li2026} Li, Y., Shen, X., Lin, Z., et al. 2026, arXiv:2612.15999
+\bibitem[Matchett \& van Soelen(2025)]{matchett2024} Matchett, N., \& van Soelen, B. 2025, MNRAS, 536, 166, doi:10.1093/mnras/stae2597
+\bibitem[Moritani et al.(2018)]{moritani2018} Moritani, Y., Kawano, T., Chimasu, S., et al. 2018, PASJ, 70, 61, doi:10.1093/pasj/psy053
+\bibitem[Speagle(2020)]{speagle2020} Speagle, J. S. 2020, MNRAS, 493, 3132, doi:10.1093/mnras/staa278
+\bibitem[Wenger et al.(2000)]{wenger2000} Wenger, M., Ochsenbein, F., Egret, D., et al. 2000, A\&AS, 143, 9, doi:10.1051/aas:2000332
+\bibitem[Yamaguchi et al.(2018)]{yamaguchi2018} Yamaguchi, M. S., Yano, T., \& Gouda, N. 2018, MNRAS, 474, 4756, doi:10.1093/mnras/stx2993
+\end{thebibliography}
+
+\end{document}
