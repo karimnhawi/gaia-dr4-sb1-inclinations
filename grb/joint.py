@@ -1,14 +1,14 @@
 """HESS J0632+057: joint fit of Gaia DR4 epoch astrometry and SALT velocities (nested sampling).
 
   joint.py gaia       astrometry only, period prior from X-rays
-  joint.py cc         astrometry + SALT absorption-line (cross-correlation) velocities
+  joint.py cc         astrometry + SALT cross-correlation velocities
   joint.py voigt      astrometry + SALT Balmer emission-wing velocities
   joint.py rv_cc / rv_voigt   velocities alone (for the consistency check)
   joint.py null       single star, astrometry only (evidence baseline)
 
 The companion is assumed dark, so the photocentre follows the Be star. Positions and proper
 motions (astrometry) and the systemic velocity are marginalised analytically.
-Velocities: Table 1 of Matchett & van Soelen (2024, arXiv:2411.12499).
+Velocities: Table 1 of Matchett & van Soelen (2025, MNRAS 536, 166; arXiv:2411.12499).
 """
 import os, sys, time, warnings
 import os; ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

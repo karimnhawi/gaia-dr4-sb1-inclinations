@@ -1,6 +1,6 @@
 """HESS J0632+057: Gaia DR4 epoch astrometry fitted at the published spectroscopic orbits.
 
-Orbit values are Table 2 of Matchett & van Soelen (2024, arXiv:2411.12499), which refits
+Orbit values are Table 2 of Matchett & van Soelen (2025, MNRAS 536, 166; arXiv:2411.12499), which refits
 Casares+2012 (C12) and Moritani+2018 (M18) and adds SALT data, all at P = 317.3 d
 (Adams+2021). Phase zero is HJD 2454857.5.
 """
