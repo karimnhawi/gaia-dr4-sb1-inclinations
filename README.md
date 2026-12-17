@@ -38,7 +38,7 @@ Others reported A and B independently in December 2026: A by V. Mathur ([Zenodo]
 
 ## Research notes
 
-Three notes have been submitted to *Research Notes of the AAS*: the first two on 14 December 2026 and the third on 15 December 2026. The LaTeX sources and PDFs in [`paper/`](paper/) are the submitted versions.
+Three notes have been submitted to *Research Notes of the AAS*: the first two on 14 December 2026 and the third on 15 December 2026. On 16 December AAS returned the HESS J0632+057 note for exceeding the 1,500-word limit (abstract, text, captions, acknowledgments and references together), so on 17 December all three were trimmed to under 1,500 words. The LaTeX sources and PDFs in [`paper/`](paper/) are the trimmed versions.
 
 1. *Astrometric Inclinations for 367,000 Gaia DR4 Single-lined Binaries, and Three K Dwarfs with 1.3–1.4 M☉ Dark Companions in 3–9 Day Orbits*: [PDF](paper/catalogue/catalogue.pdf)
 2. *A Compact Hierarchical Triple Masquerading as a Neutron-star Candidate in Gaia DR4*: [PDF](paper/triple/triple.pdf)

@@ -12,32 +12,26 @@
 \email{karimhawi@hotmail.com}
 
 \begin{abstract}
-I fitted the Gaia DR4 epoch astrometry of 367,260 single-lined spectroscopic binaries with $G < 16$ at their spectroscopic period, eccentricity and periastron time. This makes the photocentre orbit linear and gives inclinations, companion mass floors and limits on companion light. For 261,466 stars with a DR4 astrometric-spectroscopic solution, the photocentre semi-major axes agree to 1.6\% and the inclinations to a median of 0.6$^\circ$. The method independently recovers Gaia BH2, Gaia BH4 and two neutron-star candidates, and finds no new black-hole candidate. Three K dwarfs ($G = 12.5$--12.8) in 2.8--9.1\,d orbits have dark companions of 1.38, 1.29 and 1.32\,$M_\odot$ that neither a single star nor an equal pair of main-sequence stars can explain. They are massive white dwarfs or neutron stars; two were also reported independently this month, and C is new. The catalogue and 68 new astrometric orbits confirmed by the epoch velocities are public.
+I fitted the Gaia DR4 epoch astrometry of 367,260 single-lined spectroscopic binaries with $G < 16$ at their spectroscopic period, eccentricity and periastron time, giving inclinations, companion mass floors and limits on companion light. For 261,466 stars with a DR4 astrometric-spectroscopic solution, the photocentre semi-major axes agree to 1.6\% and the inclinations to a median of 0.6$^\circ$. The method independently recovers Gaia BH2, Gaia BH4 and two neutron-star candidates, and finds no new black-hole candidate. Three K dwarfs ($G = 12.5$--12.8) in 2.8--9.1\,d orbits have dark companions of 1.38, 1.29 and 1.32\,$M_\odot$ that neither a single star nor an equal pair of main-sequence stars can explain. They are massive white dwarfs or neutron stars; two were reported independently this month. The catalogue and 68 new astrometric orbits confirmed by the epoch velocities are public.
 \end{abstract}
 
-\keywords{\uat{Astrometric binary stars}{79} --- \uat{Spectroscopic binary stars}{1557} --- \uat{Neutron stars}{1108} --- \uat{White dwarf stars}{1799} --- \uat{K dwarf stars}{876} --- \uat{Catalogs}{205}}
-
-\section{Introduction}
-
-Gaia DR4 \citep{gaia2016, gaiadr4} publishes single-lined spectroscopic (SB1) orbits \citep{damerdji2026} for several hundred thousand stars without astrometric orbits, so their inclinations, companion masses and companion light are unknown. I fitted the public DR4 epoch astrometry \citep{hernandez2026} of every SB1 star with $G < 16$ at the spectroscopic period, eccentricity and periastron time, which makes the photocentre orbit linear, giving a catalogue of inclinations and a search for dark companions.
+\keywords{\uat{Astrometric binary stars}{79} --- \uat{Spectroscopic binary stars}{1557} --- \uat{Neutron stars}{1108} --- \uat{White dwarf stars}{1799}}
 
 \section{Method}
 
-For each SB1-family solution (SB1, SB1ScanAngleK1/K12, EclipsingSpectroSB1), I binned the along-scan CCD measurements per transit and fitted five single-star parameters plus four Thiele--Innes constants at fixed $(P, e, T_0)$, with errors scaled to reduced $\chi^2 = 1$; $a_0$, $i$, $\omega$ and $\Omega$ follow, with Monte Carlo uncertainties. Two quantities matter: the mass floor $M_2 \geq f(M)/\sin^3 i$, valid for any primary mass, and $R = a_0 \sin i/(\varpi\, a_1 \sin i) = 1 - \beta(1+q)/q$, where $\beta$ is the companion's fraction of the $G$-band light, so $R = 1$ for a dark companion. $\varpi$ is corrected with DR4's \texttt{tentative\_parallax\_bias} \citep{lindegren2026}; otherwise $R$ is biased high for distant stars.
+Gaia DR4 \citep{gaiadr4} gives single-lined spectroscopic (SB1) orbits \citep{damerdji2026} without inclinations for several hundred thousand stars. At the spectroscopic $(P, e, T_0)$ the photocentre orbit is linear in the DR4 epoch astrometry \citep{hernandez2026}. For each SB1-family solution with $G < 16$ (SB1, SB1ScanAngleK1/K12, EclipsingSpectroSB1), I fitted the per-transit along-scan positions with five single-star parameters plus four Thiele--Innes constants (errors scaled to reduced $\chi^2 = 1$), giving $a_0$, $i$, $\omega$ and $\Omega$. Two derived quantities matter: the mass floor $M_2 \geq f(M)/\sin^3 i$, valid for any primary mass, and $R = a_0 \sin i/(\varpi\, a_1 \sin i) = 1 - \beta(1+q)/q$, where $\beta$ is the companion's $G$-band light fraction ($R = 1$ if dark). $\varpi$ is corrected for DR4's \texttt{tentative\_parallax\_bias} \citep{lindegren2026}, without which $R$ is biased high for distant stars.
 
-A detection requires a Thiele--Innes significance above 35 and $\Delta\chi^2 > 30$. A ``clean'' solution also needs $\varpi/\sigma_\varpi > 4$, spectroscopic significance $> 8$, an IPD multi-peak fraction below 5\%, and astrometric and spectroscopic $\omega$ that agree (modulo 180$^\circ$, or $e < 0.1$). Candidates are vetted with a blind refit of the DR4 epoch velocities \citep{blomme2026}, a false-alarm test at 400 unrelated periods, a scan-angle artefact model \citep{holl2023}, DR4 and TESS \citep{ricker2015} photometry folded on the orbit, and a light test: could one main-sequence star, or an equal pair, of mass $M_2$ hide within the light that $R$ allows?
+A detection requires a Thiele--Innes significance above 35 and $\Delta\chi^2 > 30$. A ``clean'' solution also needs $\varpi/\sigma_\varpi > 4$, spectroscopic significance $> 8$, IPD multi-peak fraction $< 5$\%, and agreeing astrometric and spectroscopic $\omega$ (modulo 180$^\circ$, or $e < 0.1$). Candidates are vetted by a blind refit of the DR4 epoch velocities \citep{blomme2026}, a false-alarm test at 400 unrelated periods, DR4 and TESS \citep{ricker2015} photometry folded on the orbit, and a light test: can one main-sequence star, or an equal pair, of mass $M_2$ hide in the light $R$ allows?
 
-\section{Validation}
+\section{Validation and black holes}
 
-For the 261,466 stars with a DR4 AstroSpectroSB1 solution \citep{arenou2026}, $a_0/a_0(\mathrm{Gaia})$ spans 0.984--1.016 (16th--84th percentiles), $|\Delta i|$ has a median of 0.62$^\circ$ and an 84th percentile of 2.2$^\circ$, and the sense of rotation agrees in 98.9\% of cases. The SB1 fits independently recover Gaia BH2 ($R = 0.992 \pm 0.018$; \citealt{elbadry2023}), Gaia BH4 (6081751760764752640; \citealt{gaiabh2026}), and the neutron-star candidates 1801110822095134848 ($R = 1.033$) and 2995961897685517312 ($R = 0.999$) of \citet{elbadry2024}. Well-measured dark systems scatter by about $\pm 3$\% around $R = 1$.
+For the 261,466 stars with a DR4 AstroSpectroSB1 solution \citep{arenou2026}, $a_0/a_0(\mathrm{Gaia})$ spans 0.984--1.016 (16th--84th percentiles), $|\Delta i|$ has a median of 0.62$^\circ$ and an 84th percentile of 2.2$^\circ$, and the sense of rotation agrees for 98.9\%. The SB1 fits independently recover Gaia BH2 ($R = 0.992 \pm 0.018$; \citealt{elbadry2023}), Gaia BH4 (6081751760764752640; \citealt{gaiabh2026}), and two neutron-star candidates of \citet{elbadry2024} ($R = 1.033$, 0.999). Well-measured dark systems scatter by $\pm 3$\% around $R = 1$.
 
-\section{Black holes}
-
-Of 99 clean SB1 systems with mass floors above 1.4\,$M_\odot$ and $R$ consistent with 1, only Gaia BH2 and BH4 also exclude a luminous companion. The others have giant primaries that could hide a massive star, signs of mass transfer, or orbits the epoch velocities do not confirm. I find no new black-hole candidate.
+Of 99 clean systems with mass floors above 1.4\,$M_\odot$ and $R \approx 1$, only Gaia BH2 and BH4 also exclude a luminous companion, so there is no new black-hole candidate; the others have giant primaries able to hide a massive star, mass transfer or unconfirmed velocity orbits.
 
 \section{Three K dwarfs with 1.3--1.4\,$M_\odot$ dark companions}
 
-Among 63,502 clean SB1 systems with Sun-like or subgiant primaries, 246 have a companion above 1.2\,$M_\odot$ that cannot be a single main-sequence star. Of these, 188 pass the velocity, false-alarm and light-curve tests, and in 15 even an equal pair of main-sequence stars is excluded. Six of those 15 are not in published candidate lists \citep{elbadry2024, elbadry2026, yamaguchi2024, zhao2024, tucker2025, wen2026, shahaf2026, gaiabh2026}, and joint MCMC fits of the astrometry and velocities leave three (Table~\ref{tab:abc}; primary masses from the DR4 \texttt{nss\_masses} table). Independent analyses posted this month report A \citep{mathur2026} and B \citep{westroberts2026} with consistent companion masses (1.28 and 1.27\,$M_\odot$), and the GAMS catalogue lists B with a 1.20\,$M_\odot$ dark companion \citep{shahaf2026}. I found no earlier report of C.
+Of 63,502 clean systems with Sun-like or subgiant primaries, 246 have a companion above 1.2\,$M_\odot$ too dim to be one main-sequence star; 188 pass the velocity, false-alarm and light-curve tests, and in 15 even an equal pair is excluded. Six of the 15 are not in published candidate lists \citep{elbadry2024, elbadry2026, yamaguchi2024, zhao2024, tucker2025, wen2026, shahaf2026, gaiabh2026}, and joint fits of astrometry and velocities leave three (Table~\ref{tab:abc}; $M_1$ from DR4 \texttt{nss\_masses}). Analyses posted this month report A \citep{mathur2026} and B \citep{westroberts2026} with consistent companion masses (1.28 and 1.27\,$M_\odot$), and the GAMS catalogue lists B with 1.20\,$M_\odot$ \citep{shahaf2026}. I found no earlier report of C.
 
 \begin{table}[ht!]
 \centering
@@ -54,31 +48,28 @@ $i$ ($^\circ$) & 80 (77--83) & 94 (91--97) & 130 (127--132) \\
 $R$ & 1.04 (0.98--1.11) & 0.91 (0.82--1.00) & 0.97 (0.92--1.03) \\
 $M_1$ ($M_\odot$), $T_\mathrm{eff}$ (K) & 0.87, 5610 & 0.83, 5230 & 0.87, 5300 \\
 $M_2$ ($M_\odot$) & \textbf{1.38 (1.26--1.50)} & \textbf{1.29 (1.21--1.38)} & \textbf{1.32 (1.18--1.49)} \\
-DR4 \texttt{nss\_masses} & $M_{2,\min}$ 1.31 & $M_2$ 1.27 (combined) & $M_{2,\min}$ 0.84 \\
 \hline
 \end{tabular}
 \end{table}
 
-In all three, the velocity orbits are recovered blind, the astrometric signal is 4--70 times the 99th percentile at unrelated periods, and none shows eclipses or ellipsoidal variation, is in SIMBAD \citep{wenger2000}, or had a DR3 orbit. For C, the inclination raises DR4's minimum mass of 0.84\,$M_\odot$ to 1.32\,$M_\odot$. B's eROSITA X-rays \citep{merloni2024} are coronal ($L_X/L_\mathrm{bol} \approx 3 \times 10^{-4}$). GALEX \citep{martin2005} limits a white dwarf to $T \lesssim 12$--14\,kK for A (FUV) and $\lesssim 14$\,kK for B (NUV). A's +0.55\,mag NUV excess is chromospheric: a white dwarf at that limit would supply only a few per cent of it.
+In all three the velocity orbits are recovered blind, the astrometric signal is 4--70 times the 99th percentile at unrelated periods, and none shows eclipses or ellipsoidal variation, is in SIMBAD \citep{wenger2000}, or had a DR3 orbit. GALEX \citep{martin2005} limits a white dwarf to $\lesssim 12$--14\,kK (A, FUV) and $\lesssim 14$\,kK (B, NUV); A's +0.55\,mag NUV excess, far too large for such a white dwarf, is chromospheric.
 
-\textit{Hidden stellar pairs.} Around F stars, a $\sim$1.2\,$M_\odot$ ``dark'' companion can be a pair of M dwarfs. This is excluded for A, B and C. An equal pair of mass $M_2$ would emit about 60\% of the K dwarf's $G$-band light, far more than $R$ allows. Stability \citep{mardling2001} would also force such a pair into $P_\mathrm{in} \lesssim 1.0$, 0.56 and 1.8\,d for A, B and C, where TESS (6, 2 and 4 sectors) shows no eclipses deeper than 1\,ppt, against the tens of per cent expected.
+\textit{Hidden pairs.} Around F stars a $\sim$1.2\,$M_\odot$ ``dark'' companion can be two M dwarfs, but not here: an equal pair of mass $M_2$ would emit about 60\% of the K dwarf's $G$-band light, far more than $R$ allows, and stability \citep{mardling2001} would need $P_\mathrm{in} \lesssim 0.6$--1.8\,d, where TESS shows no eclipses deeper than 1\,ppt (tens of per cent expected).
 
-\textit{Interpretation.} A 1.3--1.4\,$M_\odot$ white dwarf with a K dwarf at 3--9\,d would fall between the post-common-envelope binaries with massive white dwarfs at $P < 3$\,d \citep{zhao2024, tucker2025} and the wider systems at 18--49\,d \citep{yamaguchi2024}. A neutron star would join the few known non-accreting neutron stars in close orbits. Far-ultraviolet spectroscopy (for a hot white dwarf) and radio pulsar searches (FAST for A and C, MeerKAT for B) can tell them apart.
+\textit{Interpretation.} A white dwarf this massive at 3--9\,d would fill the gap between known massive-white-dwarf binaries at $P < 3$\,d \citep{zhao2024, tucker2025} and 18--49\,d \citep{yamaguchi2024}; a neutron star would be one of few non-accreting ones in close orbits. Far-ultraviolet spectroscopy and pulsar searches can tell.
 
-\section{Data}
-
-The catalogue (367,260 rows: inclinations, $a_0$, $R$, mass floors and flags), 68 orbits found blind in the epoch astrometry that the epoch velocities confirm but that no DR4 table contains, and the code are on Zenodo at \dataset[doi:10.5281/zenodo.25208722]{https://doi.org/10.5281/zenodo.25208722}.
+\textit{Data.} The catalogue, 68 new astrometric orbits confirmed by the epoch velocities, and the code are on Zenodo at \dataset[doi:10.5281/zenodo.25208722]{https://doi.org/10.5281/zenodo.25208722}.
 
 \begin{acknowledgments}
 This work has made use of data from the European Space Agency (ESA) mission Gaia (\url{https://www.cosmos.esa.int/gaia}), processed by the Gaia Data Processing and Analysis Consortium (DPAC, \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the Gaia Multilateral Agreement. This paper includes data collected with the TESS mission, obtained from the MAST data archive at the Space Telescope Science Institute (STScI) \dataset[doi:10.17909/t9-nmc8-f686]{https://doi.org/10.17909/t9-nmc8-f686}, \dataset[doi:10.17909/t9-wpz1-8s54]{https://doi.org/10.17909/t9-wpz1-8s54}, \dataset[doi:10.17909/t9-r086-e880]{https://doi.org/10.17909/t9-r086-e880}.
 \end{acknowledgments}
 
-\facilities{Gaia, TESS, GALEX, eROSITA}
+\facilities{Gaia, TESS, GALEX}
 
 \software{NumPy, SciPy, pandas, PyArrow, lightkurve \citep{lightkurve2018}}
 
 \section*{Disclosure statement}
-AI tools were used to write the analysis code and to draft the manuscript text of this note, under the author's direction. The tool used was Claude Opus 5.5 (Anthropic). The author has checked the text, table and references, and responsibility for the final manuscript lies entirely with the author.
+Claude Opus 5.5 (Anthropic) wrote the analysis code and drafted the text under the author's direction. The author checked the text, table and references and is responsible for the final manuscript.
 
 \begin{thebibliography}{}
 \bibitem[Arenou et al.(2026)]{arenou2026} Arenou, F., Panuzzo, P., Leclerc, N., et al. 2026, arXiv:2612.04623
@@ -87,17 +78,14 @@ AI tools were used to write the analysis code and to draft the manuscript text o
 \bibitem[El-Badry et al.(2023)]{elbadry2023} El-Badry, K., Rix, H.-W., Cendes, Y., et al. 2023, MNRAS, 521, 4323, doi:10.1093/mnras/stad799
 \bibitem[El-Badry et al.(2024)]{elbadry2024} El-Badry, K., Rix, H.-W., Latham, D. W., et al. 2024, OJAp, 7, 58, doi:10.33232/001c.121261
 \bibitem[El-Badry et al.(2026)]{elbadry2026} El-Badry, K., Latham, D. W., Rix, H.-W., et al. 2026, OJAp, 9, doi:10.33232/001c.172274
-\bibitem[Gaia Collaboration et al.(2016)]{gaia2016} Gaia Collaboration, Prusti, T., de Bruijne, J. H. J., et al. 2016, A\&A, 595, A1, doi:10.1051/0004-6361/201629272
 \bibitem[Gaia Collaboration et al.(2026a)]{gaiadr4} Gaia Collaboration, Brown, A. G. A., Vallenari, A., et al. 2026a, A\&A, in press, doi:10.1051/0004-6361/202663679
 \bibitem[Gaia Collaboration et al.(2026b)]{gaiabh2026} Gaia Collaboration, Mazeh, T., Panuzzo, P., et al. 2026b, A\&A, in press, doi:10.1051/0004-6361/202662927
 \bibitem[Hern{\'a}ndez et al.(2026)]{hernandez2026} Hern{\'a}ndez, J., Lindegren, L., Klioner, S., et al. 2026, A\&A, in press, doi:10.1051/0004-6361/202662345
-\bibitem[Holl et al.(2023)]{holl2023} Holl, B., Fabricius, C., Portell, J., et al. 2023, A\&A, 674, A25, doi:10.1051/0004-6361/202245353
 \bibitem[Lightkurve Collaboration et al.(2018)]{lightkurve2018} Lightkurve Collaboration, Cardoso, J. V. d. M., Hedges, C., et al. 2018, Astrophysics Source Code Library, ascl:1812.013
 \bibitem[Lindegren et al.(2026)]{lindegren2026} Lindegren, L., Torra, F., Ramos-Lerate, M., et al. 2026, A\&A, in press, doi:10.1051/0004-6361/202661211
 \bibitem[Mardling \& Aarseth(2001)]{mardling2001} Mardling, R. A., \& Aarseth, S. J. 2001, MNRAS, 321, 398, doi:10.1046/j.1365-8711.2001.03974.x
 \bibitem[Martin et al.(2005)]{martin2005} Martin, D. C., Fanson, J., Schiminovich, D., et al. 2005, ApJL, 619, L1, doi:10.1086/426387
 \bibitem[Mathur(2026)]{mathur2026} Mathur, V. 2026, Zenodo, doi:10.5281/zenodo.25104160
-\bibitem[Merloni et al.(2024)]{merloni2024} Merloni, A., Lamer, G., Liu, T., et al. 2024, A\&A, 682, A34, doi:10.1051/0004-6361/202347165
 \bibitem[Ricker et al.(2015)]{ricker2015} Ricker, G. R., Winn, J. N., Vanderspek, R., et al. 2015, JATIS, 1, 014003, doi:10.1117/1.JATIS.1.1.014003
 \bibitem[Shahaf et al.(2026)]{shahaf2026} Shahaf, S., Hallakoun, N., Binnenfeld, A., et al. 2026, A\&A, submitted, arXiv:2612.15890
 \bibitem[Tucker et al.(2025)]{tucker2025} Tucker, M. A., Wheeler, A. J., Rowan, D. M., \& Huber, M. E. 2025, OJAp, 8, doi:10.33232/001c.138381
